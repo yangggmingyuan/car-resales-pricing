@@ -1,8 +1,26 @@
 /* Adapted from pre_eda.sas STEP 7 (car-resales-pricing repo):
    Extract a clean 4-digit registered_year from either the raw
    registered_year text or, as a fallback, from full_name using a
-   compiled PRX regex. Source data replaced with a small mock sample;
-   cleaning logic below is unmodified from the original script. */
+   compiled PRX regex. Source data replaced with a small mock sample
+   matching car_resale_prices.csv's column shapes (self-contained here
+   so this script can be run standalone); cleaning logic below is
+   unmodified from the original script. */
+
+data carsdata.car;
+    length full_name $60 registered_year $10;
+    infile datalines dsd delimiter='|';
+    input full_name registered_year;
+    datalines;
+2015 Maruti Suzuki Swift|2015
+2018 Hyundai Creta|
+2020 Toyota Innova Crysta|2020
+2012 Honda City|
+2021 Kia Seltos|2021
+2016 Ford EcoSport|
+2019 Tata Nexon|2019
+2014 Mahindra XUV500|
+;
+run;
 
 DATA CARSDATA.REGISTERED_CLEAN;
     SET CARSDATA.CAR; /* Load original dataset */
