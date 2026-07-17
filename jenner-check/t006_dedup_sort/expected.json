@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-17T12:20:00Z",
+  "_captured_run_id": "r_b03ccf8b84074b1c95aea57fdd548ea3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote carsdata.cleaned_step1_dropped_var1 (5 rows, 2 columns).",
+    "NOTE: 1 duplicate observations were output to DUPOUT dataset.",
+    "NOTE: 1 duplicate observations were deleted.",
+    "NOTE: Wrote carsdata.cleaned_step2_no_duplicates (4 rows, 2 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

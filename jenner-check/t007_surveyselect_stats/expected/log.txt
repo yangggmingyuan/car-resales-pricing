@@ -1,0 +1,21 @@
+NOTE: Jenner v1.5.37 (build v1.5.37+886f95a5f1.20260717T051227Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library CARSDATA assigned path=./input.
+NOTE: DATA carsdata.final_step18_reordered
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote carsdata.final_step18_reordered (6 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SURVEYSELECT data=carsdata.final_step18_reordered
+
+NOTE: PROC SURVEYSELECT completed.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=cars_sample
+
+NOTE: PROC PRINT completed: 6 observations printed, 9 variables

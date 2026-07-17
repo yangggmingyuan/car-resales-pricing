@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_surveyselect_stats",
+  "source_file": "EDA (1).sas",
+  "source_blob_sha": "2a058046192081970f62ae2e3427d74b85ea8e58",
+  "source_commit": "f06e2fcdf7d5b35983d9af34779b2e642b7df0ad",
+  "notes": "Section 2 of EDA (1).sas: PROC SURVEYSELECT (method=srs, fixed seed) draws a sample from the cleaned FINAL_STEP18_REORDERED dataset, then PROC MEANS reports descriptive statistics across the numeric columns. Copied verbatim except sampsize scaled from 10000 down to 6 to match the bundle's mock population (same column set: price, year, engine_cc, mileage_km, owner_number, power_bhp, seats, mileage_kmpl). PROC IMPORT/upstream cleaning chain replaced with a 6-row mock dataset in the post-cleaning numeric shape."
+}

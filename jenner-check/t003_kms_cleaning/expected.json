@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-17T12:05:00Z",
+  "_captured_run_id": "r_75b0852bd61344f889f41506b0d3cbd0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote carsdata.kms_clean (7 rows, 2 columns).",
+    "NOTE: Wrote carsdata.kms_binned (7 rows, 4 columns).",
+    "NOTE: Table carsdata.kms_summary created.",
+    "NOTE: PROC PRINT completed: 7 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

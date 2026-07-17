@@ -1,0 +1,35 @@
+                                 STEP 5A: Full Name Without Year Prefix and Proper Case
+
+  Obs                full_name
+    1  Maruti Suzuki Swift Vxi
+    2  Hyundai Creta Sx
+    3  Toyota Innova Crysta Zx
+    4  Honda City Vtec
+    5  Kia Seltos Htx Plus
+    6  Ford Ecosport Titanium
+    7  Tata Nexon Xz Plus
+
+                                   STEP 5B: Brand and Model Extracted from Full Name
+
+  Obs                full_name    brand              model
+    1  Maruti Suzuki Swift Vxi  Maruti   Suzuki Swift Vxi
+    2  Hyundai Creta Sx         Hyundai  Creta Sx
+    3  Toyota Innova Crysta Zx  Toyota   Innova Crysta Zx
+    4  Honda City Vtec          Honda    City Vtec
+    5  Kia Seltos Htx Plus      Kia      Seltos Htx Plus
+    6  Ford Ecosport Titanium   Ford     Ecosport Titanium
+    7  Tata Nexon Xz Plus       Tata     Nexon Xz Plus
+
+                                                    Brand Frequency
+
+                                                   The FREQ Procedure
+
+brand      Frequency
+---------------------
+Ford               1
+Honda              1
+Hyundai            1
+Kia                1
+Maruti             1
+Tata               1
+Toyota             1

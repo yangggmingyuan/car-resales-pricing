@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_dedup_sort",
+  "source_file": "pre-processing techniques.sas",
+  "source_blob_sha": "e4e6d9d2f37cefa1ab1e4830e28202dd57b5ff86",
+  "source_commit": "f06e2fcdf7d5b35983d9af34779b2e642b7df0ad",
+  "notes": "STEP 1 (drop the PROC IMPORT default VAR1 column) + STEP 2 (PROC SORT NODUPRECS BY _ALL_ with DUPOUT= to capture exact duplicates separately) from 'pre-processing techniques.sas'. Copied verbatim. PROC IMPORT replaced with a 5-row mock raw_import_base dataset (VAR1 + full_name + city) containing one exact duplicate row so both the DUPOUT and NODUPRECS paths are exercised."
+}
