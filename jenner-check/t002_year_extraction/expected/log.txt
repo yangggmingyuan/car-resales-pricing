@@ -1,0 +1,27 @@
+NOTE: Jenner v1.5.37 (build v1.5.37+886f95a5f1.20260717T051227Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library CARSDATA assigned path=./input.
+NOTE: DATA carsdata.car
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote carsdata.car (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CARSDATA.REGISTERED_CLEAN
+
+
+NOTE: Read 8 rows from CARSDATA.CAR.
+NOTE: Wrote CARSDATA.REGISTERED_CLEAN (8 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=CARSDATA.REGISTERED_CLEAN
+
+NOTE: PROC PRINT completed: 8 observations printed, 3 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_actual_registered_year.spec.json
+NOTE: PROC FREQ statement used.

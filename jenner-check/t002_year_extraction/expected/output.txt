@@ -1,0 +1,26 @@
+                                        Registered Year Extracted via PRX Regex
+
+  Obs                  full_name  registered_year  actual_registered_year
+    1  2015 Maruti Suzuki Swift   2015                               2015
+    2  2018 Hyundai Creta                                            2018
+    3  2020 Toyota Innova Crysta  2020                               2020
+    4  2012 Honda City                                               2012
+    5  2021 Kia Seltos            2021                               2021
+    6  2016 Ford EcoSport                                            2016
+    7  2019 Tata Nexon            2019                               2019
+    8  2014 Mahindra XUV500                                          2014
+
+                                        Frequency of Extracted Registered Years
+
+                                                   The FREQ Procedure
+
+actual_registered_year    Frequency
+------------------------------------
+2012                              1
+2014                              1
+2015                              1
+2016                              1
+2018                              1
+2019                              1
+2020                              1
+2021                              1

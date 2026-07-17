@@ -1,0 +1,22 @@
+                                       STEP 1: Dataset After Dropping VAR1 Column
+
+  Obs                  full_name       city
+    1  2015 Maruti Suzuki Swift   Mumbai
+    2  2018 Hyundai Creta         Delhi
+    3  2015 Maruti Suzuki Swift   Mumbai
+    4  2020 Toyota Innova Crysta  Bangalore
+    5  2012 Honda City            Chennai
+
+                                             STEP 2: Duplicate Rows Removed
+
+  Obs                 full_name    city
+    1  2015 Maruti Suzuki Swift  Mumbai
+
+                                              STEP 2: Unique Records Only
+
+  Obs                  full_name       city
+    1  2012 Honda City            Chennai
+    2  2015 Maruti Suzuki Swift   Mumbai
+    3  2018 Hyundai Creta         Delhi
+    4  2020 Toyota Innova Crysta  Bangalore
+

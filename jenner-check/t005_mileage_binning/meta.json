@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_mileage_binning",
+  "source_file": "pre_eda.sas",
+  "source_blob_sha": "c6c5fc17a0a76c34175b0881dea59df34c3e5345",
+  "source_commit": "f06e2fcdf7d5b35983d9af34779b2e642b7df0ad",
+  "notes": "STEP 15 (\"Mileage - Corrected Version\") mileage cleaning via prxchange (keeps digits and the decimal point, unlike the engine_capacity cleaner earlier in the same file which strips the decimal) plus range binning and PROC SQL summary. Copied verbatim (en-dash bin labels normalized to plain hyphens). PROC IMPORT replaced with a 7-row mock mileage sample spanning every bin plus one missing value."
+}

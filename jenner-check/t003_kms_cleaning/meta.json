@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_kms_cleaning",
+  "source_file": "pre_eda.sas",
+  "source_blob_sha": "c6c5fc17a0a76c34175b0881dea59df34c3e5345",
+  "source_commit": "f06e2fcdf7d5b35983d9af34779b2e642b7df0ad",
+  "notes": "STEP 11 kms_driven cleaning (prxchange strips non-digits) plus mileage-range binning and PROC SQL summary from pre_eda.sas. Copied verbatim (en-dash range labels normalized to plain hyphens). PROC IMPORT replaced with a 7-row mock kms_driven sample spanning every bin."
+}

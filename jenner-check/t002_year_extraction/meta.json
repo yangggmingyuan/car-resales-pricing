@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_year_extraction",
+  "source_file": "pre_eda.sas",
+  "source_blob_sha": "c6c5fc17a0a76c34175b0881dea59df34c3e5345",
+  "source_commit": "f06e2fcdf7d5b35983d9af34779b2e642b7df0ad",
+  "notes": "STEP 7 registered_year extraction via compiled PRXPARSE/PRXMATCH/PRXSUBSTR regex, with fallback to parsing the year prefix out of full_name when registered_year is blank. Copied verbatim; PROC IMPORT against car_resale_prices.csv replaced with an 8-row mock dataset (half with registered_year populated, half relying on the full_name fallback) to exercise both code paths."
+}

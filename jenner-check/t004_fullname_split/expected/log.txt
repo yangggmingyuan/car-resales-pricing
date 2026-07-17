@@ -1,0 +1,38 @@
+NOTE: Jenner v1.5.37 (build v1.5.37+886f95a5f1.20260717T051227Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library CARSDATA assigned path=./input.
+NOTE: DATA carsdata.step4_final_deduplicated
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote carsdata.step4_final_deduplicated (7 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA carsdata.step5_cleaned_fullname
+
+
+NOTE: Read 7 rows from carsdata.step4_final_deduplicated.
+NOTE: Wrote carsdata.step5_cleaned_fullname (7 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=carsdata.step5_cleaned_fullname
+
+NOTE: PROC PRINT completed: 7 observations printed, 1 variables
+NOTE: DATA carsdata.step5_fullname_split
+
+
+NOTE: Read 7 rows from carsdata.step5_cleaned_fullname.
+NOTE: Wrote carsdata.step5_fullname_split (7 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=carsdata.step5_fullname_split
+
+NOTE: PROC PRINT completed: 7 observations printed, 3 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_brand.spec.json
+NOTE: PROC FREQ statement used.

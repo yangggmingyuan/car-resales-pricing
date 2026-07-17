@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-17T12:10:00Z",
+  "_captured_run_id": "r_6402a8eb91ab4c288e047ed3523f4916",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote carsdata.step5_cleaned_fullname (7 rows, 1 columns).",
+    "NOTE: Wrote carsdata.step5_fullname_split (7 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 7 observations printed, 3 variables",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
